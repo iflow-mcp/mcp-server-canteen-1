@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-canteen"
+name = "iflow-mcp_mcp-server-canteen"
 version = "0.2.8"
 description = "MCP Server for Canteen Data"
 readme = "README.md"
